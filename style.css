@@ -86,3 +86,9 @@ footer{font:400 .85rem var(--sans);color:var(--muted);padding-top:2rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.side,.filters,.skip{display:none}.layout{display:block}details:not([open])>ul{display:block}}
+
+.portrait{float:right;width:160px;height:160px;object-fit:cover;border-radius:50%;margin:0 0 1rem 1.5rem;border:3px solid var(--line)}
+.piece{margin-bottom:1.5rem}
+.piece h3 a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
+.piece h3 a:hover{color:var(--accent)}
+@media (max-width:480px){.portrait{float:none;display:block;margin:0 0 1rem}}
