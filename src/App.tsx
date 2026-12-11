@@ -129,7 +129,7 @@ export default function App() {
       <main id="main">
         <section className="hero" id="top">
           <div className="hero-copy">
-            <p className="overline reveal">International relations · Law · Policy</p>
+            <p className="overline reveal">International relations · Law · Public Policy</p>
             <h1 className="reveal reveal-delay">
               Thoughtful work for a more <em>accessible</em> world.
             </h1>
@@ -164,7 +164,6 @@ export default function App() {
                 Open to opportunities
               </p>
             </div>
-            <span className="portrait-index">01 / 04</span>
           </div>
 
           <div className="hero-foot">
@@ -187,9 +186,9 @@ export default function App() {
             </p>
             <div className="about-columns">
               <p>
-                I’m reading BSc International Relations (Hons) with the University of London (LSE)
+                I’m currently reading BSc International Relations (Hons) with the University of London (LSE)
                 at SIM, currently averaging a 2:1. Before that, I studied law and management at
-                Temasek Polytechnic and interned at the Legal Aid Bureau and the Supreme Court.
+                Temasek Polytechnic and interned at the Supreme Court and the Legal Aid Bureau.
               </p>
               <p>
                 I’m also developing my programming skills through practical, self-directed projects.
@@ -450,7 +449,7 @@ export default function App() {
           <span>EA</span>
           <strong>Evangelina Ang</strong>
         </a>
-        <p>International relations · Law · Access to justice</p>
+        <p>International relations · Law · Public Policy</p>
         <p>© {new Date().getFullYear()} Evangelina Ang</p>
         <a href="#top">Back to top ↑</a>
       </footer>
